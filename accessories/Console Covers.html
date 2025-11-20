@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Console Covers</title>
+  <style>
+/* body */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: sans-serif;
+    }
+    body { 
+      background: rgb(2,0,36);
+      background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 12%, rgba(0,212,255,1) 44%);
+    }
+    .header {
+      display: flex;
+      align-items: center;
+    }
+    .headerone {
+      flex-grow: 1;
+    }
+    .headertwo {
+      display: flex;
+      align-items: center;
+      margin-right: 10%;
+      gap: 3em;
+    }
+    .home, .about, .login {
+      font-size: 20px; 
+    }
+    .homee, .aboutt, .login {
+      text-decoration: none;
+      color: black;
+    }
+    .homee:hover, .aboutt:hover, .login:hover {
+      text-decoration: underline;
+      color: white;
+    }
+    .search {
+      width: 250px;
+      height: 25px;
+      border-radius: 5px;
+      border: none;
+      padding-left: 10px;
+      font-size: 15px;
+    }
+    .logos {
+      width: 230px;
+      justify-self: start;
+      padding-top: 5px;
+    }
+    .container {
+      margin: auto;
+      margin-top: auto;
+      margin-bottom: auto;
+      width: 99%;
+      height: 500px;
+      display: flex;
+      gap: 1em;
+      flex-direction: column;
+      position: relative;
+      background-color: whitesmoke;
+      box-shadow: 0 0 40px 10px white;
+      border-radius: 10px 10px 0 0;
+    }
+/* console image */
+    .ps5con {
+      padding-top: 5%;
+      padding-left: 5%;
+      padding-right: 5%;
+      
+    }
+    .textcontainer {
+      margin: auto;
+      margin-top: auto;
+      margin-bottom: auto;
+      width: 99%;
+      height: 300px;
+      background: transparent
+      border-radius: 0 0 10px 10px;
+    }
+    .itemheader {
+      position: absolute;
+      top: 16%;
+      left: 1%;
+      font-size: 30px;
+      font-weight: bold;
+    }
+    .text {
+      text-align: center;
+      margin-top: 1%;
+      margin-left: 20%;
+      margin-right: 20%;
+      font-size: 25px;
+
+      /* for designing only */
+      /* background-color: rgb(236, 233, 233); */
+    }
+    p {
+      backdrop-filter: blur(300px);
+      border-radius: 10px; 
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+      <div class="headerone">
+        <img class="logos" src="/images/logo.png" alt="logopage">
+      </div>
+      <div class="headertwo">
+        <div class="home">
+          <a class="homee" href="/Home.html" title="Please log in or create a new account. Thank you!!">Home</a> 
+        </div>
+        <div class="about">
+          <a class="aboutt" href="">About</a> 
+        </div>
+        <div>
+          <a class="login" href="/LOGINPAGE.html">Log In</a>
+        </div>
+        <div>
+          <input class="search" type="search" placeholder="Search">
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <img class="ps5con" src="imagesacc/covers.webp" alt="">
+    </div>
+    <div class="itemheader">
+      PS5® Console Covers
+    </div>
+    <div class="textcontainer">
+      <div class="text">
+        <p>The only console covers made by PlayStation for PS5 that are designed to deliver the quality level you know and trust. Enrich your gaming setup with a refined metallic finish for your PS5® console.
+          Inspired by the powerful hues found in the depths of our planet, choose from the molten Volcanic Red, the alluring Cobalt Blue, or the sleek Sterling Silver</p>
+      </div>
+    </div>
+</body>
+</html>

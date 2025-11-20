@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Registration Form</title>
+    <link rel="icon" href="images/logo.png" type="image/x-icon">
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: sans-serif;
+    }
+    body { 
+      background: rgb(2,0,36);
+      background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 12%, rgba(0,212,255,1) 44%);
+    }
+    .header {
+      display: flex;
+      align-items: center;
+    }
+    .headerone {
+      flex-grow: 1;
+    }
+    .headertwo {
+      display: flex;
+      align-items: center;
+      margin-right: 10%;
+      gap: 3em;
+    }
+    .home, .about, .login {
+      font-size: 20px; 
+    }
+    .homee, .aboutt, .login {
+      text-decoration: none;
+      color: black;
+    }
+    .homee:hover, .aboutt:hover, .login:hover {
+      text-decoration: underline;
+      color: white;
+    }
+    .search {
+      width: 250px;
+      height: 25px;
+      border-radius: 5px;
+      border: none;
+      padding-left: 10px;
+      font-size: 15px;
+    }
+    .container {
+      margin: auto;
+      margin-top: auto;
+      margin-bottom: auto;
+      position: relative;
+      width: 80%;
+      height: 750px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 0 40px 10px white;
+    }
+    .bgclip {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+    }
+    .logops5 {
+      position: absolute;
+      bottom: 5%;
+      left: 2%;
+      width: 200px;
+      background-color: white;
+    }
+    .columnone, .columntwo {  
+      float: left;
+      width: 70%;
+      
+      height: 100%;
+    }
+    .columnone {
+      position: relative;
+      width: 60%;
+    }
+    .columntwo {
+      width: 40%;
+      backdrop-filter: blur(10px);
+      color: white;
+      border: 10px;
+    }
+    .logos {
+      width: 230px;
+      justify-self: start;
+      padding-top: 5px;
+    }
+    h1 {
+      text-align: center;
+      margin-top: 100px;
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+    .fullname, .pnum {
+      margin-left: 11%;
+      margin-bottom: 3  px;
+    }
+    .fstlastname, .username, .passw {
+      text-align: center;
+    }
+    .fstlastname {
+      margin-top: 10px;
+      margin-bottom: 40px;
+    }
+    .username {
+      margin-bottom: 40px;
+    }
+    .passw {
+      margin-bottom: 10px;
+    }
+    .fname, .lname, .uname, .pass {
+      height: 30px;
+      font-size: 17px;
+      padding-left: 10px;
+      border-radius: 4px;
+      background-color: transparent;
+      border: 1px solid white;
+      font-size: 18px;
+      color: white;
+      padding-left: 10px;
+    }
+    .fname:hover, .lname:hover, .uname:hover, .pass:hover {
+      background-color: white;
+      color: black;
+    }
+    .uname, .pass {
+      width: 78%;
+    }
+    .flname, .emailadd, .password {
+      display: flex;
+      margin-left: 11%;
+    }
+    .emailadd, .password {
+      margin-bottom: 10px;
+    }
+    .fnsize {
+      width: 44%;
+    }
+    .checkboxterm {
+      display: flex;
+      padding-left: 11%;
+    }
+    .terms {
+      margin-right: 10px;
+    }
+    .buttonsignup {
+      margin-top: 20px;
+      margin-left: 11%;
+      width: 78%;
+      height: 40px;
+      cursor: pointer;
+      border-radius: 4px;
+      border: none;
+      border-color: white;
+      transition: transform .2s;
+    }
+    .buttonsignup:hover {
+      background-color: blue;
+      font-weight: bold;
+      font-size: 15px;
+      color: white;
+    }
+    .termcond {
+      color: yellowgreen;
+    }
+  </style>
+  <body>
+<!-- This is the top header of the page -->
+    <div class="header">
+  <!-- On the header page, I added three anchor tags and a search bar. -->
+      <div class="headerone">
+        <img class="logos" src="images/logo.png" alt="logopage">
+      </div>
+      <div class="headertwo">
+        <div class="home">
+          <a class="homee" href="Home.html" title="Please log in or create a new account. Thank you!!">Home</a> 
+        </div>
+        <div class="about">
+          <a class="aboutt" href="">About</a> 
+        </div>
+        <div>
+          <a class="login" href="LOGINPAGE.html">Log In</a>
+        </div>
+        <div>
+          <input class="search" type="search" placeholder="Search">
+        </div>
+      </div>
+    </div>    
+    <div class="container">
+      <img class="bgclip" src="images/g.webp" alt="">
+      <img class="logops5" src="/gameimage/ps5logo.png" alt="">
+      <div class="columnone">    
+      </div>
+<!-- Personal Information  -->
+      <div class="columntwo">
+        <h1>Create Account</h1>
+        <div class="personalinfo">
+  <!-- In the sign-up, I inserted four text boxes, all of that need to be filled out. -->
+          <form action="LOGINPAGE.html">
+            <div class="flname">
+              <div class="fnsize">
+                <label class="fn" for="">First Name</label>
+              </div>
+              <div>
+                <label class="ln" for="">Last Name </label>
+              </div>
+            </div>
+            <div class="fstlastname">
+              <input class="fname" type="text" required>
+              <input class="lname" type="text" required>
+            </div>
+              <div class="emailadd">
+                <label class="emad" for="">Email Address</label>
+              </div>
+            <div class="username">
+              <input class="uname" type="email" required>
+            </div>
+            <div>
+              <label class="password" for="">Password</label>
+            </div>
+            <div class="passw">
+              <input class="pass" type="password" required>
+            </div>
+            <div class="checkboxterm">
+              <input class="terms" type="checkbox" required>
+              <p>I agree with the <span class="termcond">Terms and Conditions</span></p>
+            </div>
+            <div>
+  <!-- When you click the sign up button, you will be taken back to the log in page, where you can enter the information you provided on the sign up page. -->
+              <button class="buttonsignup" type="submit">Sign Up</button>
+            </div>
+          </form>
+      </div>
+    </div>
+  </body>
+</html>

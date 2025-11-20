@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Home Page</title>
+    <link rel="icon" href="images/logo.png" type="image/x-icon">
+  </head>
+  <style>
+/* header page */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: sans-serif;
+    }
+    body {
+      background: rgb(2,0,36);
+      background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 12%, rgba(0,212,255,1) 44%);
+    }
+    .header {
+      display: flex;
+      align-items: center;
+    }
+    .headerone {
+      flex-grow: 1;
+    }
+    .logos {
+      width: 230px;
+      justify-self: start;
+      padding-top: 5px;
+    }
+    .headertwo {
+      display: flex;
+      align-items: center;
+      margin-right: 10%;
+      gap: 3em;
+    }
+    .home, .about, .login {
+      font-size: 20px;
+    }
+    .homee, .aboutt, .login {
+      text-decoration: none;
+      color: black;
+    }
+    .homee:hover, .aboutt:hover, .login:hover {
+      text-decoration: underline;
+      color: white;
+    }
+    .search {
+      width: 250px;
+      height: 25px;
+      border-radius: 5px;
+      border: none;
+      padding-left: 10px;
+      font-size: 15px;
+    }
+/* body of the page */
+    .container {
+      margin: auto;
+      margin-top: auto;
+      margin-bottom: auto;
+      width: 100%;
+      height: auto;
+      display: flex;
+      gap: 1em;
+      flex-direction: column;
+      background-color: whitesmoke;
+      box-shadow: 0 0 40px 10px white;
+    }
+/* video clip on top page */
+    .introhome {
+      width: 100%;
+      height: 800px;
+      position: relative;
+      text-align: center;
+  /* video clip */
+    }
+    .consolps5 {
+      width: 100%;
+      height: 100%;
+      opacity: .5;
+    }
+  /* text (play like never before) */
+    .textheader1 {
+      color: white;
+      position: absolute;
+      top: 40%;
+      left: 31%;
+      font-size: 50px;
+      font-weight:bold;
+      text-shadow: 5px 5px black
+    }
+  /* text (specs) */
+    .textcontent {
+      position: absolute;
+      top: 50%;
+      left: 20%;
+      right: 20%;
+      font-size: 20px;
+    }
+  /* text (model group) */
+    .consoleinfo {
+      position: absolute;
+      top: 95%;
+      left: 1%;
+      right: 75.5%;
+      font-size: 10px;
+    }
+  /* ps5 logo */
+    .psfivelogo {
+      position: absolute;
+      top: 0;
+      left: 40px;
+      width: 350px;
+    }
+/* accessories header */
+    .acceheader {
+      text-align: center;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      font-size: 60px;
+      font-style: italic;
+      padding-top: 30px;
+
+    }
+    .rowone, .rowtwo, .rowthree {
+      justify-content:space-evenly;
+    }
+    .rowone {
+      display: flex;
+    }
+    .rowtwo {
+      display: flex;
+    }
+    .rowthree {
+      display: flex;
+    }
+/* first row */
+   .accitem1, .accitem2, .accitem3, .accitem4 {
+    width: 450px;
+    height: 350px;
+    transition: transform .2s;
+    }
+   .itemimg:hover, .itemimg9:hover {
+    box-shadow: 5px 5px 20px 0px black;
+    transform: scale(1.02);
+    opacity: 1.0;
+   }
+/* first column */
+   .accitem1 {
+    display: flex;
+    flex-direction: column;
+   }
+/* anchor tags */
+   a {
+    text-decoration: none;
+   }
+   .itemimg {
+    width: 100%;
+    height: 90%;
+    border-radius: 20px;
+    opacity: 0.7; 
+   }
+   .itemimg9 {
+    width: 100%;
+    height: 90%;
+    border-radius: 20px;
+    background-color: white;
+    opacity: 0.7;
+   }
+   .itemword {
+    width: 100%;
+    height: 10%;
+    padding-top: 2%;
+   }
+/* second column */
+   .accitem2 {
+    display: flex;
+    flex-direction: column;
+   }
+/* Second row */
+   .accitem5, .accitem6, .accitem7, .accitem8 {
+    width: 450px;
+    height: 350px;
+   }
+/* Third row */
+   .accitem9, .accitem10 {
+    width: 450px;
+    height: 350px;
+   }
+/* name of items */
+   .nameofitemacc {
+    text-align: center;
+    color: blue;
+   }
+/* header games */
+   .games {
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+    font-style: italic;
+    padding-top: 30px;
+    color: white;
+   }
+ /* video games */
+   .videogames {
+    width: 100%;
+    height: 720px;
+    position: relative;
+    text-align: center;
+    margin-bottom: 40px;
+   }
+  /* video clip */
+   .spiderman {
+    width: 100%;
+    height: 100%;
+    opacity: .4;
+   }
+  /* text 1 */
+   .spidermantext1 {
+    position: absolute;
+    color: white;
+    top: 30%;
+    left: 40%;
+    font-size: 40px;
+    font-weight: bold;
+    text-shadow: 5px 5px black
+   }
+  /* text 2 */
+   .spidermantext2 {
+    position: absolute;
+    color: white;
+    top: 39%;
+    left: 35%;
+    right: 35%;
+    font-size: 20px;
+   }
+   .grtps5 {
+    color: white;
+    text-align: center;
+    font-size: 35px;
+   }
+   .gamecontainer {
+    /* border: 1px solid black; */
+    width: 100%;
+    height: auto;
+    display: flex;
+    gap: 2em;
+    background: rgb(0,0,0);
+    background: linear-gradient(90deg, rgba(0,0,0,1) 0%, rgba(77,72,72,1) 40%, rgba(158,158,158,1) 76%, rgba(201,201,201,1) 96%);
+    flex-direction: column;
+   }
+   .newrel {
+    clip-path: polygon(0% 0%, 100% 0, 87% 50%, 100% 100%, 0% 100%);
+    width: 360px;
+    color: white;
+    background-color: rgb(236, 51, 51);
+    font-size: 40px;
+    padding-top: 10px;
+    padding-left: 40px;
+    padding-bottom: 10px;
+    font-style: italic;
+   }
+   .gamerow1, .gamerow2, .gamerow3 {
+    justify-content:space-evenly;
+    display: flex;
+   }
+   .gamecolumn {
+    width: 480px;
+    height: 600px;
+    text-align: center;
+   }
+   .gameimg {
+    width: 90%;
+    height: 90%;
+    border-radius: 10px;
+    transition: transform .2s;
+   }
+   .gameimg:hover {
+    box-shadow: 5px 5px 20px 5px white;
+    transform: scale(1.02);
+   }
+   .nameofgames {
+    padding-top: 1%;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+   }
+/* socialmedia */
+   .socialmd {
+    width: 100%;
+    height: 255px;
+    margin-top: 30px;
+    background-color: rgb(238, 228, 210);
+    opacity: .8;
+    font-size: 40px;
+   }
+   .followus {
+    padding-top: 2%;
+    text-align: center;
+   }
+  /* social media logo */
+   .mediacontainer {
+    gap: 1em;
+    display: flex;
+    justify-content: center;
+    margin-top: 2%;
+    width: 100%;
+    height: 130px;
+   }
+   .smedialogo {
+    width: 80px;
+    border-radius: 10px;
+   }
+   .smedialogo:hover {
+    box-shadow: 0 0 15px 10px rgb(41, 231, 104);
+   }
+/* marvels logo */
+   .marvelscontainer {
+    width: 100%;
+    height: 250px;
+    display: flex;
+   }
+   .marvelsdisplay {
+    width: 100%;
+    height: 100px;
+    margin-top: 30px;
+   }
+   .marvelslogo {
+    height: 100%;
+    margin-left: 50px;
+    margin-bottom: 10px;
+   }
+   .marveltext {
+    margin-left: 50px;
+    color: white;
+   }
+  </style>
+  <body>
+<!-- Header -->
+    <div class="header">
+      <div class="headerone">
+        <img class="logos" src="images/logo.png" alt="logopage">
+      </div>
+      <div class="headertwo">
+        <div class="home">
+          <a class="homee" href="Home.html" title="Please log in or create a new account. Thank you!!">Home</a>
+        </div>
+        <div class="about">
+          <a class="aboutt" href="">About</a>
+        </div>
+        <div>
+          <a class="login" href="LOGINPAGE.html">Log Out</a>
+        </div>
+        <div>
+          <input class="search" type="search" placeholder="Search">
+        </div>
+      </div>
+    </div>
+<!-- accessocies and games container -->
+    <div class="container">
+      <div class="introhome">
+        <img class="consolps5" src="gameimage/ps5.gif" alt="">
+        <div class="textheader1">
+          PLAY LIKE NEVER BEFORE™
+        </div>
+        <div>
+          <img class="psfivelogo" src="gameimage/ps5logo.png" alt="">
+        </div>
+        <div class="textcontent">
+          Experience lightning-fast loading with an ultra-high speed SSD, deeper immersion with support for haptic feedback1, adaptive triggers1 and 3D Audio*, and an all-new generation of incredible PlayStation games.
+        </div>
+        <p class="consoleinfo">PS5® console (CFI-2000 model group – slim) is now available in select countries and will continue to become available globally. </p>
+        <p></p>
+      </div>
+<!-- header of the accessories -->
+        <div>
+          <h1 class="acceheader">ACCESSORIES</h1>
+        </div>
+<!-- first row -->
+          <div class="rowone">
+
+  <!-- first row first column -->
+            <a href="/accessories/ps5console.html" target="_blank">
+              <div class="accitem1">
+                <img class="itemimg" src="images/console.webp" alt="">     
+                <div class="itemword">
+                <p class="nameofitemacc">PS5 Console</p>
+                </div>
+              </div>
+            </a>
+            
+  <!-- first row second column -->
+            <a href="/accessories/WirelessController.html" target="_blank">
+              <div class="accitem2">
+                <img class="itemimg" src="images/wireless.webp" alt="">
+                <div class="itemword">
+                  <p class="nameofitemacc">DualSense™ Wireless Controller</p>
+                </div>
+              </div>
+            </a>
+            
+  <!-- first row third colum -->
+            <a href="/accessories/Remote Player.html" target="_blank">
+              <div class="accitem3">
+                <img class="itemimg" src="images/Remoteplayer.webp" alt="">
+                <div>
+                  <p class="nameofitemacc">PlayStation Portal™ Remote Player</p>
+                </div>
+              </div>
+            </a>
+            
+  <!-- first row fourth colum -->
+            <a href="/accessories/Wireless Headset.html" target="_blank">
+              <div class="accitem4">
+                <img class="itemimg" src="images/headset.webp" alt="">
+                <div>
+                  <p class="nameofitemacc">PULSE Elite™ Wireless Headset</p>
+                </div>
+              </div>
+            </a> 
+          </div>
+
+<!-- second row -->
+          <div class="rowtwo">
+
+  <!-- second row first column -->
+            <a href="/accessories/Wireless Earbuds.html" target="_blank">
+              <div class="accitem5">
+                <img class="itemimg" src="images/earbuds.webp" alt="">
+                <div>
+                  <p class="nameofitemacc">PULSE Explore™ Wireless Earbuds</p>
+                </div>
+              </div>
+            </a>
+            
+  <!-- second row second column -->
+            <a href="/accessories/Edge wireless controller.html" target="_blank">
+              <div class="accitem6">
+                <img class="itemimg" src="images/edge.webp" alt="">
+                <div>
+                  <p class="nameofitemacc">DualSense Edge™ Wireless Controller</p>
+                </div>
+              </div>
+            </a>
+            
+  <!-- second row third column -->
+            <a href="/accessories/controller.html" target="_blank">
+              <div class="accitem7">
+                <img class="itemimg" src="images/controller.webp" alt="">
+                <div>
+                  <p class="nameofitemacc">Access™ Controller</p>
+                </div>
+              </div>
+            </a>
+            
+  <!-- second row fourth column -->
+            <a href="/accessories/Console Covers.html" target="_blank">
+              <div class="accitem8">
+                <img class="itemimg" src="images/covers.webp" alt="">
+                <div>
+                  <p class="nameofitemacc">PS5 Console Covers</p>
+                </div>
+              </div>
+            </a> 
+          </div>
+
+<!-- third row -->
+          <div class="rowthree">
+  <!-- third row first column -->
+            <a href="/accessories/Media Remote.html" target="_blank">
+              <div class="accitem9">
+                <img class="itemimg9" src="images/remote.webp" alt="">
+                <div>
+                  <p class="nameofitemacc">Media Remote</p>
+                </div>
+              </div>
+            </a>
+            
+  <!-- third row second column -->
+            <a href="/accessories/HD Camera.html" target="_blank">
+              <div class="accitem10">
+                <img class="itemimg" src="images/camera.webp" alt="">
+                <div>
+                  <p class="nameofitemacc">HD Camera</p>
+                </div>
+              </div>
+            </a> 
+          </div>
+<!-- group of games -->
+          <div class="gamecontainer">
+            <div class="games">
+              <h1>Games</h1>
+            </div>          
+  <!-- video games -->
+            <div class="videogames">
+              <img class="spiderman" src="video/spiderman.gif" alt="">
+              <div>
+                <p class="spidermantext1">THE STORY SO FAR</p>
+                <p class="spidermantext2">Reacquaint yourself with Peter & Miles™ epic backstories from the last two games in the series.</p>
+              </div>
+            </div>
+            <div class="grtps5">Great PS4 & PS5 games out now or coming soon</div>
+            <div class="newrel">New Releases</div>
+
+<!-- first row -->
+            <div class="gamerow1">              
+  <!-- first column -->
+              <a href="/gameshtml/hogwart legacy.html" target="_blank">
+                <div class="gamecolumn">
+                  <img class="gameimg" src="gameimage/hogwarts.jpg" alt="">
+                  <div>
+                    <p class="nameofgames">Hogwarts Legacy</p>
+                  </div>
+                </div>
+              </a>
+              
+  <!-- second column -->
+              <a href="/gameshtml/Spider-Man.html" target="_blank">
+                <div class="gamecolumn">
+                  <img class="gameimg" src="gameimage/spiderman2.jpg" alt="">
+                  <div>
+                    <p class="nameofgames">Marvel's Spider-Man 2</p>
+                  </div>
+                </div>
+              </a>
+              
+  <!-- third column -->
+              <a href="/gameshtml/tekken 8.html" target="_blank">
+                <div class="gamecolumn">
+                  <img class="gameimg" src="gameimage/tekken8.webp" alt="">
+                  <div>
+                    <p class="nameofgames">Tekken 8</p>
+                  </div>
+                </div>
+              </a>
+                
+  <!-- fourth column -->
+              <a href="/gameshtml/EA Sports fc 24.html" target="_blank">
+                <div class="gamecolumn">
+                  <img class="gameimg" src="gameimage/fc24.avif" alt="">
+                  <div>
+                    <p class="nameofgames">EA SPORTS™ FC 24</p>
+                  </div>
+                </div>
+              </a>    
+            </div>
+
+<!-- second row -->
+              <div class="gamerow2">
+  <!-- first column -->
+                <a href="/gameshtml/Suicide Squad.html" target="_blank">
+                  <div class="gamecolumn">
+                    <img class="gameimg" src="gameimage/suicide.jpg" alt="">
+                    <div>
+                      <p class="nameofgames">Suicide Squad: Kill the Justice League</p>
+                    </div>
+                  </div>
+                </a>
+                
+  <!-- second column -->
+                <a href="/gameshtml/Prince of persia.html" target="_blank">
+                  <div class="gamecolumn">
+                    <img class="gameimg" src="gameimage/prince.jpg" alt="">
+                    <div>
+                      <p class="nameofgames">Prince of Persia The Lost Crowne</p>
+                    </div>
+                  </div>
+                </a>
+                
+  <!-- third column -->
+                <a href="/gameshtml/God of War.html" target="_blank">
+                  <div class="gamecolumn">
+                    <img class="gameimg" src="gameimage/war.jpg" alt="">
+                    <div>
+                      <p class="nameofgames">God of War™ Ragnarök</p>
+                    </div>
+                  </div>
+                </a>
+                
+  <!-- fourth column -->
+                <a href="/gameshtml/Call of Duty.html" target="_blank">
+                  <div class="gamecolumn">
+                    <img class="gameimg" src="gameimage/modern.jpg" alt="">
+                    <div>
+                      <p class="nameofgames">Call of Duty: Modern Warfare III</p>
+                    </div>
+                  </div>
+                </a> 
+              </div>
+          </div>
+      </div>
+<!-- social media container -->
+      <div class="socialmd">
+        <div>
+          <p class="followus">Follow us on social media</p>
+        </div>
+        <div class="mediacontainer">
+            <div>
+              <a href="https://twitter.com/PlayStationAsia" target="_blank">
+                <img class="smedialogo" src="socialmedialogo/twitter.webp" alt="twitter" title="twitter">
+              </a>
+            </div>
+            <div>
+              <a href="https://web.facebook.com/PlayStationAsia?_rdc=1&_rdr" target="_blank">
+                <img class="smedialogo" src="socialmedialogo/fb.webp" alt="facebook">
+              </a>
+            </div>
+            <div>
+              <a href="https://www.instagram.com/playstationasia/" target="_blank">
+                <img class="smedialogo" src="socialmedialogo/instagram.webp" alt="instagram">
+              </a>
+            </div>
+            <div>
+              <a href="https://www.youtube.com/PlayStationAsia" target="_blank">
+                <img class="smedialogo" src="socialmedialogo/youtube.webp" alt="yuotube">
+              </a>
+            </div>
+        </div>
+      </div>
+<!-- marvel logo container -->
+      <div class="marvelscontainer">
+        <div class="marvelsdisplay">
+          <a href="https://www.marvel.com" target="_blank">
+            <img class="marvelslogo" src="socialmedialogo/marvel.webp" alt="">
+          </a>
+          <p class="marveltext">© 2022 MARVEL</p>
+          <p class="marveltext">© 2022 Sony Interactive Entertainment LLC.Developed by Insomniac Games, Inc.</p>
+        </div>
+      </div>
+  </body>
+</html>

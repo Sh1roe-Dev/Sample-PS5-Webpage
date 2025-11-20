@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prince of Persia The Lost</title>
+  <style>
+/* body */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: sans-serif;
+    }
+    body {
+      background: rgb(2,0,36);
+      background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 12%, rgba(0,212,255,1) 44%);
+    }
+    .header {
+      display: flex;
+      align-items: center;
+    }
+    .headerone {
+      flex-grow: 1;
+    }
+    .headertwo {
+      display: flex;
+      align-items: center;
+      margin-right: 10%;
+      gap: 3em;
+    }
+    .home, .about, .login {
+      font-size: 20px;
+    }
+    .homee, .aboutt, .login {
+      text-decoration: none;
+      color: black;
+    }
+    .homee:hover, .aboutt:hover, .login:hover {
+      text-decoration: underline;
+      color: white;
+    }
+    .search {
+      width: 250px;
+      height: 25px;
+      border-radius: 5px;
+      border: none;
+      padding-left: 10px;
+      font-size: 15px;
+    }
+    .logos {
+      width: 230px;
+      justify-self: start;
+      padding-top: 5px;
+    }
+    .container {
+      margin: auto;
+      margin-top: auto;
+      margin-bottom: auto;
+      width: 99%;
+      height: 800px;
+      display: flex;
+      gap: 1em;
+      flex-direction: column;
+      position: relative;
+      background-color: black;
+      box-shadow: 0 0 40px 10px white;
+      border-radius: 10px 10px 0 0;
+    }
+/* console image */
+    .imageorvideo {
+      width: 100%;
+      height: 100%;
+    }
+    .itemheader {
+      position: absolute;
+      top: 15%;
+      left: 5%;
+      font-size: 30px;
+      font-weight: bold;
+      color: aqua;
+    }
+    .text {
+      position: absolute;
+      text-align: justify;
+      top: 25%;
+      left: 5%;
+      right: 50%;
+      font-size: 25px;
+    }
+    p {
+      padding-right: 10px;
+      color: white;
+      font-size: 20px;
+      color: white;
+    }
+    .imgone {
+      width: 300px;
+      position: absolute;
+      top: 75%;
+      left: 5%;
+    }
+    .imgtwo {
+      width: 300px;
+      position: absolute;
+      top: 75%;
+      left: 22%;
+      transition: transform .2;
+    }
+    .imgone:hover, .imgtwo:hover {
+      box-shadow: 0px 0px 20px 5px white;
+      transform: scale(1.02);
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+      <div class="headerone">
+        <img class="logos" src="/images/logo.png" alt="logopage">
+      </div>
+      <div class="headertwo">
+        <div class="home">
+          <a class="homee" href="/Home.html" title="Please log in or create a new account. Thank you!!">Home</a>
+        </div>
+        <div class="about">
+          <a class="aboutt" href="">About</a>
+        </div>
+        <div>
+          <a class="login" href="/LOGINPAGE.html">Log In</a>
+        </div>
+        <div>
+          <input class="search" type="search" placeholder="Search">
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <img class="imageorvideo" src="/gameshtml/imagegames/persia.avif" alt="">
+      <div class="itemheader">
+        Prince of Persia The Lost
+      </div>
+      <div class="text">
+        <p>Enter a mythological Persia-inspired world in the grip of a corrupting curse. Boasting a striking, stylish new aesthetic, this thrilling action-adventure introduces a brand new Prince.  </p>
+        <br>
+          <p>
+            As sword-wielding prodigy Sargon you'll combine acrobatic combat with extraordinary Time Powers and super abilities to navigate diverse biomes filled with time-corrupted enemies and mythological beasts.  
+          </p>
+        <br>
+          <p>
+            It's time to write a new legend.
+          </p>
+        <br>
+          <p></p>
+      </div>
+      <div>
+        <img class="imgone" src="/gameshtml/imagegames/persia1.webp" alt="">
+        <img class="imgtwo" src="/gameshtml/imagegames/persia2.webp" alt="">
+      </div>
+    </div>
+</body>
+</html>

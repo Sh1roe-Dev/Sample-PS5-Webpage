@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tekken 8</title>
+  <style>
+/* body */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: sans-serif;
+    }
+    body {
+      background: rgb(2,0,36);
+      background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 12%, rgba(0,212,255,1) 44%);
+    }
+    .header {
+      display: flex;
+      align-items: center;
+    }
+    .headerone {
+      flex-grow: 1;
+    }
+    .headertwo {
+      display: flex;
+      align-items: center;
+      margin-right: 10%;
+      gap: 3em;
+    }
+    .home, .about, .login {
+      font-size: 20px;
+    }
+    .homee, .aboutt, .login {
+      text-decoration: none;
+      color: black;
+    }
+    .homee:hover, .aboutt:hover, .login:hover {
+      text-decoration: underline;
+      color: white;
+    }
+    .search {
+      width: 250px;
+      height: 25px;
+      border-radius: 5px;
+      border: none;
+      padding-left: 10px;
+      font-size: 15px;
+    }
+    .logos {
+      width: 230px;
+      justify-self: start;
+      padding-top: 5px;
+    }
+    .container {
+      margin: auto;
+      margin-top: auto;
+      margin-bottom: auto;
+      width: 99%;
+      height: 800px;
+      display: flex;
+      gap: 1em;
+      flex-direction: column;
+      position: relative;
+      background-color: black;
+      box-shadow: 0 0 40px 10px white;
+      border-radius: 10px 10px 0 0;
+    }
+/* console image */
+    .imageorvideo {
+      width: 100%;
+      height: 100%;
+    }
+    .itemheader {
+      position: absolute;
+      top: 15%;
+      left: 5%;
+      font-size: 30px;
+      font-weight: bold;
+      color: aqua;
+    }
+    .text {
+      position: absolute;
+      text-align: justify;
+      top: 25%;
+      left: 5%;
+      right: 50%;
+      font-size: 25px;
+    }
+    p {
+      padding-right: 10px;
+      color: white;
+      font-size: 22px;
+    }
+    .imgone {
+      width: 300px;
+      position: absolute;
+      top: 75%;
+      left: 5%;
+    }
+    .imgtwo {
+      width: 300px;
+      position: absolute;
+      top: 75%;
+      left: 22%;
+      transition: transform .2;
+    }
+    .imgone:hover, .imgtwo:hover {
+      box-shadow: 0px 0px 20px 5px white;
+      transform: scale(1.02);
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+      <div class="headerone">
+        <img class="logos" src="/images/logo.png" alt="logopage">
+      </div>
+      <div class="headertwo">
+        <div class="home">
+          <a class="homee" href="/Home.html" title="Please log in or create a new account. Thank you!!">Home</a>
+        </div>
+        <div class="about">
+          <a class="aboutt" href="">About</a>
+        </div>
+        <div>
+          <a class="login" href="/LOGINPAGE.html">Log In</a>
+        </div>
+        <div>
+          <input class="search" type="search" placeholder="Search">
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <img class="imageorvideo" src="/gameshtml/imagegames/tekken8.webp" alt="">
+      <div class="itemheader">
+        Tekken 8
+      </div>
+      <div class="text">
+        <p>Feel the power of every hit in Tekken 8, the latest entry in the legendary fighting game franchise from Bandai Namco. </p>
+        <br>
+          <p>
+            Utilising the power and realism of Unreal Engine 5, Tekken 8 pushes the envelope for fighting games by taking full advantage of the power of the latest generation of consoles.  
+          </p>
+        <br>
+          <p>
+            Ground-breaking new features, breathtakingly detailed character models and dramatic environments make this one of the most visually stunning and immersive titles in the genre yet. 
+          </p>
+        <br>
+          <p>Tekken 8 picks up after the gruesome battle that ended in Heihachi Mishima’s defeat in Tekken 7, focusing on a new rivalry, pitting father against son as Jin Kazama stands in defiance against Kazuya Mishima in a city-shattering face-to-face showdown.</p>
+      </div>
+      <div>
+        <img class="imgone" src="/gameshtml/imagegames/tekken81.webp" alt="">
+        <img class="imgtwo" src="/gameshtml/imagegames/tekken82.webp" alt="">
+      </div>
+    </div>
+</body>
+</html>

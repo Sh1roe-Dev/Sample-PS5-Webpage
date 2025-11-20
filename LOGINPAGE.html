@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Log in Page</title>
+    <link rel="icon" href="images/logo.png" type="image/x-icon">
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: sans-serif;
+    }
+    body { 
+      background: rgb(2,0,36);
+      background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 12%, rgba(0,212,255,1) 44%);
+    }
+    .header {
+      display: flex;
+      align-items: center;
+    }
+    .headerone {
+      flex-grow: 1;
+    }
+    .headertwo {
+      display: flex;
+      align-items: center;
+      margin-right: 10%;
+      gap: 3em;
+    }
+    .home, .about, .login {
+      font-size: 20px; 
+    }
+    .homee, .aboutt, .login {
+      text-decoration: none;
+      color: black;
+    }
+    .homee:hover, .aboutt:hover, .login:hover {
+      text-decoration: underline;
+      color: white;
+    }
+    .search {
+      width: 250px;
+      height: 25px;
+      border-radius: 5px;
+      border: none;
+      padding-left: 10px;
+      font-size: 15px;
+    }
+    .intro {
+      margin-top: 40px;
+      margin-left: 100px;
+      font-size: 35px;
+      backdrop-filter: blur(70px);
+    }
+    .introinfo {
+      margin-left: 100px;
+      margin-top: 10px;
+      font-size: 20px;
+      font-style: italic;
+      backdrop-filter: blur(70px);
+      width: 66%;
+    }
+    .container {
+      margin: auto;
+      margin-top: auto;
+      margin-bottom: auto;
+      position: relative;
+      width: 80%;
+      height: 750px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: url('images/background.jpg') no-repeat;
+      background-size: cover;
+      background-position: center;
+      box-shadow: 0 0 40px 10px white;
+    }
+    .columnone, .columntwo {  
+      float: left;
+      width: 70%;
+      padding: 10px;
+      height: 100%;
+    }
+    .columnone {
+      width: 60%;
+    }
+    .columntwo {
+      width: 40%;
+      backdrop-filter: blur(10px);
+      color: white;
+      border: 10px;
+    }
+    .welcome {
+      color: black;
+      margin-top: 80%;
+      font-size: 70px;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px white;
+      margin-left: 20px;
+      
+    }
+    .welsocial {
+      display: flex;
+      height: 50%;
+    }
+    .icons {
+      width: 500px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      padding: 30px 20px;
+    }
+    .myweb { 
+      color: black;
+      font-size: 30px;
+      margin-left: 70px;
+      backdrop-filter: blur(70px);
+    }
+    .mywebb {
+      width: 40%;
+    }
+    .logos {
+      width: 230px;
+      justify-self: start;
+      padding-top: 5px;
+    }
+    .loginpage {
+      text-align: center;
+      margin-top: 20%;
+      margin-bottom: 40px;
+      font-size: 40px;
+    }
+    .boxinput {
+      width: 100%;
+      height: 30px;
+      margin-bottom: 5px;
+      border-radius: 4px;
+      background-color: transparent;
+      border: 1px solid white;
+      font-size: 20px;
+      color: white;
+      padding-left: 10px;
+    }
+    .boxinput:hover {
+      background-color: white;
+      color: black;
+    }
+    .inputbox {
+      width: 60%;
+    }
+    .spacing {
+      height: 10px;
+    }
+    .checkbox, .inputbox {
+      margin-top: 20px;
+      margin-left: 20%;
+    }
+    .buttonlog {
+      margin-top: 10px;
+      margin-left: 20%;
+      width: 60%;
+      height: 40px;
+      cursor: pointer;
+      border-radius: 4px;
+      border: none;
+      border-color: white;
+      transition: transform .2s;
+    }
+    .buttonlog:hover {
+      background-color: blue;
+      font-weight: bold;
+      font-size: 15px;
+      color: white;
+    }
+    .pgrph {
+      margin-left: 20%;
+      margin-top: 20px;
+    }
+    .signup {
+      color: rgb(235, 174, 60);
+      text-decoration: none;
+    }
+    .signup:hover {
+      text-decoration: underline;
+    }
+  </style>
+  <body>
+<!-- This is the top header of the page -->
+    <div class="header">
+  <!-- On the header page, I added three anchor tags and a search bar. -->
+      <div class="headerone">
+        <img class="logos" src="images/logo.png" alt="logopage">
+      </div>
+      <div class="headertwo">
+        <div class="home">
+          <a class="homee" href="Home.html" title="Please log in or create a new account. Thank you!!">Home</a> 
+        </div>
+        <div class="about">
+          <a class="aboutt" href="">About</a> 
+        </div>
+        <div>
+          <a class="login" href="LOGINPAGE.html">Log In</a>
+        </div>
+        <div>
+          <input class="search" type="search" placeholder="Search">
+        </div>
+      </div>
+    </div>  
+<!-- body page -->
+    <div class="container">
+      <div class="columnone">
+        <div class="welsocial">
+          <div>
+            <h1 class="welcome">Welcome!</h1>
+          </div>
+  <!-- I also have four social media accounts linked to the website that I created. -->
+          <div class="icons">
+            <div>
+              <a href="https://web.facebook.com/playstation" target="_blank">
+                <img src="images/fb.png" alt="facebook" title="facebook">
+              </a>
+              <a href="https://www.instagram.com/playstation" target="_blank">
+                <img src="images/instagram.png" alt="instagram" title="instagram">
+              </a>
+            </div>
+            <div>
+              <a href="https://twitter.com/PlayStation" target="_blank">
+                <img src="images/twitter.png" alt="twitter" title="twitter">
+              </a>
+              <a href="https://www.youtube.com/@PlayStation" target="_blank">
+                <img src="images/yt.png" alt="youtube" title="youtube">
+              </a>
+            </div>  
+          </div>
+        </div>
+        <div class="mywebb">
+          <h3 class="myweb">To My New Website.</h3>
+        </div>
+        <h3 class="intro">Introducing the PS5 console and accessories</h3>
+        <div class="introinfo">
+          <p >Experience an all-new generation of incredible PlayStation games.</p>
+        </div>  
+      </div>
+<!-- Its a content of input email and password -->
+      <div class="columntwo">
+          <h1 class="loginpage">Log In</h1>
+          <form action="Home.html">
+              <div class="inputbox">
+                <input class="boxinput" type="text" required>
+                <label>Email</label>
+              </div>
+              <div class="inputbox">
+                <input class="boxinput" type="password" required>
+                <label>Password</label>
+              </div>
+  <!-- Once you click the log in button, you will go to the home page. --> 
+  <!-- It is also required for this program to enter an email and password -->
+        <label for=""><input class="checkbox" type="checkbox">Remember me?</label> <br>   
+          <button class="buttonlog" type="submit">LOG IN</button>
+      </form>
+  <!-- When you click sign up, you will go to the registration page. -->
+      <p class="pgrph">Don't have an account? <span><a class="signup" href="RegistrationForm.html">Sign Up</a></span></p>
+      </div>
+    </div>
+  </body>
+</html>
